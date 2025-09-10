@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Happy Birthday Priyakshi (Shonaaa)</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Multi-step Overlay -->
+  <div id="multi-step-overlay" class="overlay">
+    <!-- Step 1 -->
+    <div class="step" id="step-1">
+      <h1>Are you ready?</h1>
+      <div class="buttons">
+        <button id="btn-ready-yes" class="btn btn-yes">Yes</button>
+        <button id="btn-ready-no" class="btn btn-no">No</button>
+      </div>
+    </div>
+    <!-- Step 2 -->
+    <div class="step hidden" id="step-2">
+      <h1>Turn on the light</h1>
+      <button id="btn-light-on" class="btn btn-yes">Turn On</button>
+    </div>
+    <!-- Step 3 -->
+    <div class="step hidden" id="step-3">
+      <h1>Would you like to listen to a song?</h1>
+      <div class="buttons">
+        <button id="btn-music-yes" class="btn btn-yes">Yes</button>
+        <button id="btn-music-no" class="btn btn-no">No</button>
+      </div>
+    </div>
+    <!-- Goodbye on No -->
+    <div class="step hidden" id="step-no">
+      <h2>That's okay! Come back anytime. 💖</h2>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <div id="main-content" class="hidden">
+    <div class="background-glow"></div>
+    <div class="heart-bg"></div>
+    <div class="balloon-bg"></div>
+
+    <!-- Watermarked Happy Birthday Banner -->
+    <div class="birthday-banner"></div>
+
+    <header>
+      <h1>
+        Priyakshi (Shonaaa) 💖
+      </h1>
+      <p class="birthday-message">
+        Happy Birthday, my love! Wishing you a day as wonderful as you are.<br>
+        You fill my world with happiness, laughter, and light.<br>
+        May all your dreams come true. Cheers to many more beautiful moments together!
+      </p>
+    </header>
+
+    <!-- Music: only plays, no label/button -->
+    <audio id="romantic-audio" src="music/your_song.mp3" preload="auto"></audio>
+
+    <main>
+      <section>
+        <div class="gallery-flex">
+          <!-- Childhood Memories Box -->
+          <div class="gallery-block childhood">
+            <h3>Childhood Memories</h3>
+            <div class="gallery-images">
+              <img src="photos/photo1.jpeg" alt="Childhood Photo 1" />
+              <img src="photos/photo2.jpeg" alt="Childhood Photo 2" />
+            </div>
+          </div>
+          <!-- Traditional Looks (centered) -->
+          <div class="gallery-block traditional">
+            <h3>Traditional Looks</h3>
+            <div class="gallery-images">
+              <img src="photos/photo3.jpeg" alt="Traditional Photo 3" />
+              <img src="photos/photo4.jpeg" alt="Traditional Photo 4" />
+            </div>
+          </div>
+          <!-- Our Love Story Box -->
+          <div class="gallery-block couple">
+            <h3>Our Love Story</h3>
+            <div class="gallery-images">
+              <img src="photos/photo5.jpeg" alt="Couple Photo 5" />
+              <img src="photos/photo6.jpeg" alt="Couple Photo 6" />
+              <img src="photos/photo7.jpeg" alt="Couple Photo 7" />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        You're the spark in my heart and the joy in my life.<br>
+        May your birthday bring you all the happiness in the world. <br>
+        I love you more than words can say. Happy Birthday, Priyakshi (Shonaaa)!<br>
+        Our journey together is my greatest treasure.<br>
+        💝 Forever yours, with lots of hugs and kisses! 💝
+      </p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+:root {
+  --primary: #e75480;
+  --secondary: #ffd6e0;
+  --vibrant-bg: linear-gradient(135deg,#ffe6ee 0%, #ffbad8 40%, #ffc6f6 100%);
+  --gallery-size: 120px;
+  --transition-timing: cubic-bezier(0.4, 0, 0.2, 1);
+  --frame-color:#e75480cc;
+}
+
+/* Responsive and Vibrant Mode */
+body {
+  margin: 0;
+  font-family: 'Segoe Script', cursive, Arial, sans-serif;
+  background: linear-gradient(120deg,#fff7fb 0%, #ffd6e0 100%);
+  color: var(--primary);
+  overflow-x: hidden;
+  min-height: 100vh;
+  transition:background 0.6s var(--transition-timing);
+}
+
+.vibrant {
+  background: var(--vibrant-bg) !important;
+}
+
+/* Overlay & Steps (same as before) */
+
+/* ... keep the overlay, button, step styles from previous ... */
+
+/* Balloons Decoration */
+.balloon-bg {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.balloon {
+  position: absolute;
+  width: 60px; height: 85px;
+  background: radial-gradient(circle at 60% 30%, #ffd1e3 55%, #ff8dc7 100%);
+  border-radius: 30px 30px 38px 38px / 45px 45px 80px 80px;
+  box-shadow: 0 0 20px #ffafe6c0;
+  animation: floatBalloon 7s linear infinite;
+}
+@keyframes floatBalloon {
+  to { transform: translateY(-120vh) rotate(8deg); opacity:0.7;}
+}
+
+/* Happy Birthday Watermark Banner */
+.birthday-banner {
+  position: absolute;
+  top: 10%; left: 0; width:100%; height:120px;
+  background: none;
+  z-index:-1;
+  pointer-events: none;
+}
+.birthday-banner:after {
+  content:"🎉 Happy Birthday Priyakshi (Shonaaa) 🎈";
+  display:block;
+  width:100%;
+  text-align:center;
+  font-size:2.7rem;
+  font-weight:900;
+  color:#ff5ca7cc;
+  letter-spacing:0.13em;
+  text-shadow:0 2px 20px #fff0f9,0 0 16px #ffb2e7d0;
+  opacity:0.31;
+  font-family:'Segoe Script',cursive;
+}
+
+/* Gallery Flex Layout */
+.gallery-flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap:2.1em;
+  align-items:start;
+}
+
+.gallery-block {
+  background:#fff0f4cc;
+  border:6px solid var(--frame-color);
+  box-shadow:0 0 10px var(--frame-color);
+  border-radius:18px;
+  padding:1.3em 1em 2em 1em;
+  min-width:200px;
+  max-width:350px;
+  flex:1 1 250px;
+  margin:0.6em;
+  animation:fadeInUp 1.1s ease forwards;
+}
+
+.gallery-block.traditional {
+  max-width:350px;
+  min-width:220px;
+  flex:2 1 280px;
+}
+
+.gallery-block h3 {
+  text-align:center;
+  margin-bottom:0.5em;
+  color:var(--primary);
+}
+
+.gallery-images {
+  display: grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+}
+
+.gallery-images img {
+  width:100%;
+  border-radius:13px;
+  border:4px solid white;
+  box-shadow:0 4px 20px #e7548033;
+  object-fit:cover;
+  cursor:pointer;
+  transition:transform 0.4s,filter 0.4s;
+}
+.gallery-images img:hover,
+.gallery-images img:focus {
+  transform:scale(1.14);
+  filter:brightness(1.12);
+  box-shadow:0 11px 39px #e7548088;
+}
+
+/* Animations and Responsive */
+@keyframes fadeInUp {
+  from { opacity:0;transform:translateY(30px);}
+  to { opacity:1;transform:translateY(0);}
+}
+
+@media (max-width:1050px){
+  .gallery-flex { flex-direction:column; align-items:center;}
+  .gallery-block {max-width:90vw;}
+}
+@media (max-width:600px){
+  .birthday-banner:after{font-size:1.4rem;}
+  .gallery-images {
+    grid-template-columns:1fr;
+    gap: 8px;
+  }
+}
+
+footer p {
+  font-size:1.25em;
+  font-weight:600;
+  color:var(--primary);
+  line-height:1.5;
+  white-space:pre-wrap;
+}
